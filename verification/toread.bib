@@ -1,0 +1,31 @@
+@Article{Haltermann2024,
+  author={Haltermann, Jan
+  and Wehrheim, Heike},
+  title={Exchanging information in cooperative software validation},
+  journal={Software and Systems Modeling},
+  year={2024},
+  month={Jun},
+  day={01},
+  volume={23},
+  number={3},
+  pages={695-719},
+  abstract={Cooperative software validation aims at having verification and/or testing tools cooperate on the task of correctness checking. Cooperation involves the exchange of information about currently achieved results in the form of (verification) artifacts. These artifacts are typically specialized to the type of analysis performed by the tool, e.g., bounded model checking, abstract interpretation or symbolic execution, and hence require the definition of a new artifact for every new cooperation to be built. In this article, we introduce a unified artifact (called Generalized Information Exchange Automaton, short GIA) supporting the cooperation of over-approximating with under-approximating analyses. It provides information gathered by an analysis to its partner in a cooperation, independent of the type of analysis and usage context within software validation. We provide a formal definition of this artifact in the form of an automaton together with two operators on GIAs. The first operation reduces a program by excluding these parts, where the information that they are already processed is encoded in the GIA. The second operation combines partial results from two GIAs into a single on. We show that computed analysis results are never lost when connecting tools via these operations. To experimentally demonstrate the feasibility, we have implemented two such cooperation: one for verification and one for testing. The obtained results show the feasibility of our novel artifact in different contexts of cooperative software validation, in particular how the new artifact is able to overcome some drawbacks of existing artifacts.},
+  issn={1619-1374},
+  doi={10.1007/s10270-024-01155-3},
+  url={https://doi.org/10.1007/s10270-024-01155-3}
+}
+
+
+@inproceedings{10.5555/1998496.1998532,
+  author = {Beyer, Dirk and Keremoglu, M. Erkan and Wendler, Philipp},
+  title = {Predicate abstraction with adjustable-block encoding},
+  year = {2010},
+  publisher = {FMCAD Inc},
+  address = {Austin, Texas},
+  abstract = {Several successful software model checkers are based on a technique called single-block encoding (SBE), which computes costly predicate abstractions after every single program operation. Large-block encoding (LBE) computes abstractions only after a large number of operations, and it was shown that this significantly improves the verification performance. In this work, we present adjustable-block encoding (ABE), a unifying framework that allows to express both previous approaches. In addition, it provides the flexibility to specify any block size between SBE and LBE, and also beyond LBE, through the adjustment of one single parameter. Such a unification of different concepts makes it easier to understand the fundamental properties of the analysis, and makes the differences of the variants more explicit. We evaluate different configurations on example C programs, and identify one that is currently the best.},
+  booktitle = {Proceedings of the 2010 Conference on Formal Methods in Computer-Aided Design},
+  pages = {189–198},
+  numpages = {10},
+  location = {Lugano, Switzerland},
+  series = {FMCAD '10}
+}

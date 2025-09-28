@@ -1,0 +1,68 @@
+@inproceedings{10.1145/2632362.2632372,
+  author = {Jakobs, Marie-Christine and Wehrheim, Heike},
+  title = {Certification for configurable program analysis},
+  year = {2014},
+  isbn = {9781450324526},
+  publisher = {Association for Computing Machinery},
+  address = {New York, NY, USA},
+  url = {https://doi.org/10.1145/2632362.2632372},
+  doi = {10.1145/2632362.2632372},
+  abstract = {Configurable program analysis (CPA) is a generic concept for the formalization of different software analysis techniques in a single framework. With the tool CPAchecker, this framework allows for an easy configuration and subsequent automatic execution of analysis procedures ranging from data-flow analysis to model checking. The focus of the tool CPAchecker is thus on analysis. In this paper, we study configurability from the point of view of software certification. Certification aims at providing (via a prior analysis) a certificate of correctness for a program which is (a) tamper-proof and (b) more efficient to check for validity than a full analysis. Here, we will show how, given an analysis instance of a CPA, to construct a corresponding sound certification instance, thereby arriving at configurable program certification. We report on experiments with certification based on different analysis techniques, and in particular explain which characteristics of an underlying analysis allow us to design an efficient (in the above (b) sense) certification procedure.},
+  booktitle = {Proceedings of the 2014 International SPIN Symposium on Model Checking of Software},
+  pages = {30–39},
+  numpages = {10},
+  keywords = {Certification, Configuration, Program Analysis, Proof Carrying Code},
+  location = {San Jose, CA, USA},
+  series = {SPIN 2014},
+  comment = "Creating witnesses in CPAchecker"
+}
+
+@article{witness1,
+  author = {Beyer, Dirk and Dangl, Matthias and Dietsch, Daniel and Heizmann, Matthias and Lemberger, Thomas and Tautschnig, Michael},
+  title = {Verification Witnesses},
+  year = {2022},
+  issue_date = {October 2022},
+  publisher = {Association for Computing Machinery},
+  address = {New York, NY, USA},
+  volume = {31},
+  number = {4},
+  issn = {1049-331X},
+  url = {https://doi.org/10.1145/3477579},
+  doi = {10.1145/3477579},
+  abstract = {Over the last years, witness-based validation of verification results has become an established practice in software verification: An independent validator re-establishes verification results of a software verifier using verification witnesses, which are stored in a standardized exchange format. In addition to validation, such exchangable information about proofs and alarms found by a verifier can be shared across verification tools, and users can apply independent third-party tools to visualize and explore witnesses to help them comprehend the causes of bugs or the reasons why a given program is correct. To achieve the goal of making verification results more accessible to engineers, it is necessary to consider witnesses as first-class exchangeable objects, stored independently from the source code and checked independently from the verifier that produced them, respecting the important principle of separation of concerns. We present the conceptual principles of verification witnesses, give a description of how to use them, provide a technical specification of the exchange format for witnesses, and perform an extensive experimental study on the application of witness-based result validation, using the validators CPAchecker, UAutomizer, CPA-witness2test, and FShell-witness2test.},
+  journal = {ACM Trans. Softw. Eng. Methodol.},
+  month = sep,
+  articleno = {57},
+  numpages = {69},
+  keywords = {certifying algorithm, formal methods, data-flow analysis, model checking, program analysis, software verification, witness validation, correctness witness, Violation witness}
+}
+
+@inbook{witness2,
+  title = {Software Verification Witnesses 2.0},
+  ISBN = {9783031661495},
+  ISSN = {1611-3349},
+  url = {http://dx.doi.org/10.1007/978-3-031-66149-5_11},
+  DOI = {10.1007/978-3-031-66149-5_11},
+  booktitle = {Model Checking Software},
+  publisher = {Springer Nature Switzerland},
+  author = {Ayaziová,  Paulína and Beyer,  Dirk and Lingsch-Rosenfeld,  Marian and Spiessl,  Martin and Strejček,  Jan},
+  year = {2024},
+  month = oct,
+  pages = {184–203}
+}
+
+@online{ViolationWitnessSchema,
+  author    = {{SoSy-Lab}},
+  title     = {Online Schema for Violation Witness 2.0},
+  url       = {https://sosy-lab.gitlab.io/benchmarking/sv-witnesses/yaml/violation-witnesses.html},
+  year      = {2025}, 
+  urldate   = {2025-05-30}
+}
+
+@online{CorrectnesWitnessSchema,
+  author    = {{SoSy-Lab}},
+  title     = {Online Schema for Correctness Witness 2.0},
+  url       = {https://sosy-lab.gitlab.io/benchmarking/sv-witnesses/yaml/correctness-witnesses.html},
+  year      = {2025}, 
+  urldate   = {2025-05-30}
+}

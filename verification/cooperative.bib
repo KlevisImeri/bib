@@ -1,0 +1,156 @@
+@InProceedings{10.1007/978-3-031-66149-5_13,
+  author="Beyer, Dirk
+  and Chien, Po-Chun
+  and Lee, Nian-Ze",
+  editor="Neele, Thomas
+  and Wijs, Anton",
+  title="Augmenting Interpolation-Based Model Checking with Auxiliary Invariants",
+  booktitle="Model Checking Software",
+  year="2025",
+  publisher="Springer Nature Switzerland",
+  address="Cham",
+  pages="227--247",
+  abstract="Software model checking is a challenging problem, and generating relevant invariants is a key factor in proving the safety properties of a program. Program invariants can be obtained by various approaches, including lightweight procedures based on data-flow analysis and intensive techniques using Craig interpolation. Although data-flow analysis runs efficiently, it often produces invariants that are too weak to prove the properties. By contrast, interpolation-based approaches build strong invariants from interpolants, but they might not scale well due to expensive interpolation procedures. Invariants can also be injected into model-checking algorithms to assist the analysis. Invariant injection has been studied for many well-known approaches, including k-induction, predicate abstraction, and symbolic execution. We propose an augmented interpolation-based verification algorithm that injects external invariants into interpolation-based model checking (McMillan, 2003), a hardware model-checking algorithm recently adopted for software verification. The auxiliary invariants help prune unreachable states in Craig interpolants and confine the analysis to the reachable parts of a program. We implemented the proposed technique in the verification framework CPAchecker and evaluated it against mature SMT-based methods in CPAchecker as well as other state-of-the-art software verifiers. We found that injecting invariants reduces the number of interpolation queries needed to prove safety properties and improves the run-time efficiency. Consequently, the proposed invariant-injection approach verified difficult tasks that none of its plain version (i.e., without invariants), the invariant generator, or any compared tools could solve.",
+  isbn="978-3-031-66149-5"
+}
+
+@inproceedings{10.1007/978-3-030-61362-4_8,
+  author = {Beyer, Dirk and Wehrheim, Heike},
+  title = {Verification Artifacts in Cooperative Verification: Survey and Unifying Component Framework},
+  year = {2020},
+  isbn = {978-3-030-61361-7},
+  publisher = {Springer-Verlag},
+  address = {Berlin, Heidelberg},
+  url = {https://doi.org/10.1007/978-3-030-61362-4_8},
+  doi = {10.1007/978-3-030-61362-4_8},
+  abstract = {The goal of cooperative verification is to combine verification approaches in such a way that they work together to verify a system model. In particular, cooperative verifiers provide exchangeable information (verification artifacts) to other verifiers or consume such information from other verifiers with the goal of increasing the overall effectiveness and efficiency of the verification process.This paper first gives an overview over approaches for leveraging strengths of different techniques, algorithms, and tools in order to increase the power and abilities of the state of the art in software verification. To limit the scope, we restrict our overview to tools and approaches for automatic program analysis. Second, we specifically outline cooperative verification approaches and discuss their employed verification artifacts. Third, we formalize all artifacts in a uniform way, thereby fixing their semantics and providing verifiers with a precise meaning of the exchanged information.},
+  booktitle = {Leveraging Applications of Formal Methods, Verification and Validation: Verification Principles: 9th International Symposium on Leveraging Applications of Formal Methods, ISoLA 2020, Rhodes, Greece, October 20–30, 2020, Proceedings, Part I},
+  pages = {143–167},
+  numpages = {25},
+  keywords = {Tool combination, Execution report, Reducer, Partial verification, Exchange format, Verification witness, Conditional model checking, Software verification, Cooperative verification},
+  location = {Rhodes, Greece}
+}
+
+@inproceedings{10.1145/2393596.2393664,
+  author = {Beyer, Dirk and Henzinger, Thomas A. and Keremoglu, M. Erkan and Wendler, Philipp},
+  title = {Conditional model checking: a technique to pass information between verifiers},
+  year = {2012},
+  isbn = {9781450316149},
+  publisher = {Association for Computing Machinery},
+  address = {New York, NY, USA},
+  url = {https://doi.org/10.1145/2393596.2393664},
+  doi = {10.1145/2393596.2393664},
+  abstract = {Software model checking, as an undecidable problem, has three possible outcomes: (1) the program satisfies the specification, (2) the program does not satisfy the specification, and (3) the model checker fails. The third outcome usually manifests itself in a space-out, time-out, or one component of the verification tool giving up; in all of these failing cases, significant computation is performed by the verification tool before the failure, but no result is reported. We propose to reformulate the model-checking problem as follows, in order to have the verification tool report a summary of the performed work even in case of failure: given a program and a specification, the model checker returns a condition Ψ ---usually a state predicate--- such that the program satisfies the specification under the condition Ψ ---that is, as long as the program does not leave the states in which Ψ is satisfied. In our experiments, we investigated as one major application of conditional model checking the sequential combination of model checkers with information passing. We give the condition that one model checker produces, as input to a second conditional model checker, such that the verification problem for the second is restricted to the part of the state space that is not covered by the condition, i.e., the second model checker works on the problems that the first model checker could not solve. Our experiments demonstrate that repeated application of conditional model checkers, passing information from one model checker to the next, can significantly improve the verification results and performance, i.e., we can now verify programs that we could not verify before.},
+  booktitle = {Proceedings of the ACM SIGSOFT 20th International Symposium on the Foundations of Software Engineering},
+  articleno = {57},
+  numpages = {11},
+  keywords = {coverage, formal verification, model checking, program analysis, sequential combination, testing},
+  location = {Cary, North Carolina},
+  series = {FSE '12},
+  comment = "Conditional model checking is making diffrent algorithms tranverse differnt state spaces of the program and eleminated the redundacy of tranversing the same state space by passing a so called condition."
+}
+
+@Inbook{Henzinger2003,
+  author="Henzinger, Thomas A.
+  and Jhala, Ranjit
+  and Majumdar, Rupak
+  and Sanvido, Marco A. A.",
+  editor="Dershowitz, Nachum",
+  title="Extreme Model Checking",
+  bookTitle="Verification: Theory and Practice: Essays Dedicated to Zohar Manna on the Occasion of His 64th Birthday",
+  year="2003",
+  publisher="Springer Berlin Heidelberg",
+  address="Berlin, Heidelberg",
+  pages="332--358",
+  abstract="One of the central axioms of extreme programming is the disciplined use of regression testing during stepwise software development. Due to recent progress in software model checking, it has become possible to supplement this process with automatic checks for behavioral safety properties of programs, such as conformance with locking idioms and other programming protocols and patterns. For efficiency reasons, all checks must be incremental, i. e., they must reuse partial results from previous checks in order to avoid all unnecessary repetition of expensive verification tasks. We show that the lazy-abstraction algorithm, and its implementation in Blast, can be extended to support the fully automatic and incremental checking of temporal safety properties during software development.",
+  isbn="978-3-540-39910-0",
+  doi="10.1007/978-3-540-39910-0_16",
+  url="https://doi.org/10.1007/978-3-540-39910-0_16",
+  comment= "BLAST regression testin. It compares the witness (partial they say) results from the previous runs with the current program and find the differences and what new needs to be tested."
+}
+
+
+@InProceedings{10.1007/978-3-319-66197-1_8,
+  author="Jakobs, Marie-Christine",
+  editor="Cimatti, Alessandro
+  and Sirjani, Marjan",
+  title="PART{\$}{\$}{\_}{\backslash}mathrm {\{}PW{\}}{\$}{\$}: From Partial Analysis Results to a Proof Witness",
+  booktitle="Software Engineering and Formal Methods",
+  year="2017",
+  publisher="Springer International Publishing",
+  address="Cham",
+  pages="120--135",
+  abstract="Today, verification tools do not only output yes or no, but also provide correctness arguments or counterexamples. While counterexamples help to fix bugs, correctness arguments are used to increase the trust in program correctness, e.g., in Proof-Carrying Code (PCC). Correctness arguments are well-studied for single analyses, but not when a set of analyses together verifies a program, each of the analyses checking only a particular part. Such a set of partial, complementary analyses is often used when a single analysis would fail or is inefficient on some program parts.",
+  isbn="978-3-319-66197-1",
+  comment="After making different algorithms solve the specifc parts of the program they are good then thre partial resuls they get should be combained into one. This paper shows the soundness and correctines of conbining these partial results"
+}
+
+
+@inproceedings{10.1145/3180155.3180259,
+  author = {Beyer, Dirk and Jakobs, Marie-Christine and Lemberger, Thomas and Wehrheim, Heike},
+  title = {Reducer-based construction of conditional verifiers},
+  year = {2018},
+  isbn = {9781450356381},
+  publisher = {Association for Computing Machinery},
+  address = {New York, NY, USA},
+  url = {https://doi.org/10.1145/3180155.3180259},
+  doi = {10.1145/3180155.3180259},
+  abstract = {Despite recent advances, software verification remains challenging. To solve hard verification tasks, we need to leverage not just one but several different verifiers employing different technologies. To this end, we need to exchange information between verifiers. Conditional model checking was proposed as a solution to exactly this problem: The idea is to let the first verifier output a condition which describes the state space that it successfully verified and to instruct the second verifier to verify the yet unverified state space using this condition. However, most verifiers do not understand conditions as input.In this paper, we propose the usage of an off-the-shelf construction of a conditional verifier from a given traditional verifier and a reducer. The reducer takes as input the program to be verified and the condition, and outputs a residual program whose paths cover the unverified state space described by the condition. As a proof of concept, we designed and implemented one particular reducer and composed three conditional model checkers from the three best verifiers at SV-COMP 2017. We defined a set of claims and experimentally evaluated their validity. All experimental data and results are available for replication.},
+  booktitle = {Proceedings of the 40th International Conference on Software Engineering},
+  pages = {1182–1193},
+  numpages = {12},
+  keywords = {conditional model checking, formal verification, program analysis, sequential combination, software verification, testing},
+  location = {Gothenburg, Sweden},
+  series = {ICSE '18},
+  comment = "Not every verfier has cabibilities of taking in a condition (partial result) so just change the code with a refiner."
+}
+
+@inproceedings{10.1145/3510003.3510064,
+  author = {Beyer, Dirk and Haltermann, Jan and Lemberger, Thomas and Wehrheim, Heike},
+  title = {Decomposing software verification into off-the-shelf components: an application to CEGAR},
+  year = {2022},
+  isbn = {9781450392211},
+  publisher = {Association for Computing Machinery},
+  address = {New York, NY, USA},
+  url = {https://doi.org/10.1145/3510003.3510064},
+  doi = {10.1145/3510003.3510064},
+  abstract = {Techniques for software verification are typically realized as cohesive units of software with tightly coupled components. This makes it difficult to re-use components, and the potential for workload distribution is limited. Innovations in software verification might find their way into practice faster if provided in smaller, more specialized components.In this paper, we propose to strictly decompose software verification: the verification task is split into independent subtasks, implemented by only loosely coupled components communicating via clearly defined interfaces. We apply this decomposition concept to one of the most frequently employed techniques in software verification: counterexample-guided abstraction refinement (CEGAR). CEGAR is a technique to iteratively compute an abstract model of the system. We develop a decomposition of CEGAR into independent components with clearly defined interfaces that are based on existing, standardized exchange formats. Its realization component-based CEGAR (C-CEGAR) concerns the three core tasks of CEGAR: abstract-model exploration, feasibility check, and precision refinement. We experimentally show that --- despite the necessity of exchanging complex data via interfaces --- the efficiency thereby only reduces by a small constant factor while the precision in solving verification tasks even increases. We furthermore illustrate the advantages of C-CEGAR by experimenting with different implementations of components, thereby further increasing the overall effectiveness and testing that substitution of components works well.},
+  booktitle = {Proceedings of the 44th International Conference on Software Engineering},
+  pages = {536–548},
+  numpages = {13},
+  keywords = {CEGAR, abstraction refinement, cooperative verification, decomposition, software engineering, software verification},
+  location = {Pittsburgh, Pennsylvania},
+  series = {ICSE '22}
+}
+
+@article{DBLP:journals/corr/abs-2008-04551,
+  author       = {Jan Haltermann and
+                  Heike Wehrheim},
+  title        = {Cooperative Verification via Collective Invariant Generation},
+  journal      = {CoRR},
+  volume       = {abs/2008.04551},
+  year         = {2020},
+  url          = {https://arxiv.org/abs/2008.04551},
+  eprinttype    = {arXiv},
+  eprint       = {2008.04551},
+  timestamp    = {Fri, 14 Aug 2020 15:14:45 +0200},
+  biburl       = {https://dblp.org/rec/journals/corr/abs-2008-04551.bib},
+  bibsource    = {dblp computer science bibliography, https://dblp.org},
+  comment = "Having a master algorithm which ask several other algorithms to solve specific parts"
+}
+
+https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/msr14.pdf
+microsoft using ai to selecct the algorithms that will be used  
+
+
+@INPROCEEDINGS{11029805,
+  author={Richter, Cedric and Chalupa, Marek and Jakobs, Marie-Christine and Wehrheim, Heike},
+  booktitle={2025 IEEE/ACM 47th International Conference on Software Engineering (ICSE)}, 
+  title={Cooperative Software Verification via Dynamic Program Splitting}, 
+  year={2025},
+  volume={},
+  number={},
+  pages={2087-2099},
+  keywords={Benchmark testing;Software systems;Software;Software reliability;Software engineering;Software verification;cooperation;program splitting;off-the-shelf tools},
+  doi={10.1109/ICSE55347.2025.00092}
+}
